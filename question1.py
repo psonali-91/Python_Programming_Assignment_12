@@ -1,3 +1,6 @@
+# Write a peogram which accepts a one character and check whether it is vowel or consonant
+
+
 def vovelchar(vowel_char):
     result = ['a', 'e', 'i', 'o', 'u']
     if vowel_char.lower() in result:
